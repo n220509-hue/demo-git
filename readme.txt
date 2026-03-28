@@ -1,0 +1,1 @@
+echo "you are precious in the sight of god"
